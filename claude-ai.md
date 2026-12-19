@@ -8,3 +8,9 @@
 - playwirght mcp tools --> browser automation tools
 - mCP -> AI tools integrations
 - cursor rules directory 
+- spec driven design
+- ```npx playwright codegen https://```
+
+## essential commands
+- /usage
+- /cost --> if using api key
