@@ -30,4 +30,5 @@
     - client -> ada di host, connect ke server
 - MCP can host local or remote
 - /mcp add name - command
-- 
+- bloated context window
+- inspect context
