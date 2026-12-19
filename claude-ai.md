@@ -14,3 +14,7 @@
 ## essential commands
 - /usage
 - /cost --> if using api key
+- /model --> check which model we use?
+- /agents ... create subagent, extpert assistant to handle subtask
+- /config ... example remove auto compact?
+- custom slash command ... use skills
