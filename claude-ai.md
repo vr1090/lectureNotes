@@ -18,3 +18,16 @@
 - /agents ... create subagent, extpert assistant to handle subtask
 - /config ... example remove auto compact?
 - custom slash command ... use skills
+    - .claude/skills/SKILLS.md
+
+## extending claude with MCP
+- mcp is tooling
+- what happen when we want to change model?
+- extra level of indirection
+- MCP:
+    - host -> claude code
+    - server -> gateway to tools
+    - client -> ada di host, connect ke server
+- MCP can host local or remote
+- /mcp add name - command
+- 
