@@ -312,6 +312,7 @@ jin, jikan,
     - nani
     - doko ... di mana
     - dochira ... yg mana
+        - dochi ... ini lebih kasual aja
     - nannin ... berapa orang
     - nangatsu ... berapa bulan
     - nanichi .... berapa hari
@@ -321,3 +322,5 @@ jin, jikan,
     - ikura ... harga berapa
     - how ... douste .. naze ..  bagaimana ... artinya kenapa
     - doyatte ... bagaimana caranya 
+    - dou ... how bagaimana ...
+        - kesannya gimana ... jepan ...
