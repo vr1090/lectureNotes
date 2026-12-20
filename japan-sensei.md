@@ -324,3 +324,9 @@ jin, jikan,
     - doyatte ... bagaimana caranya 
     - dou ... how bagaimana ...
         - kesannya gimana ... jepan ...
+
+## jepan 27 dec
+- jepan test kanji 7-9 
+- PR kosakata ... 
+    - kirim ke irinsan
+
