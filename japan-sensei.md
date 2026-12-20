@@ -305,3 +305,19 @@ halaman 93
 ## 3 nov
 jin, jikan, 
 ## minggu ketemu
+
+
+## jepang 20 dec
+- kata tanya
+    - nani
+    - doko ... di mana
+    - dochira ... yg mana
+    - nannin ... berapa orang
+    - nangatsu ... berapa bulan
+    - nanichi .... berapa hari
+    - itsu .. kapan
+    - nanen ... berapa
+    - nansai ... oikutsu ... lebih sopan 
+    - ikura ... harga berapa
+    - how ... douste .. naze ..  bagaimana ... artinya kenapa
+    - doyatte ... bagaimana caranya 
