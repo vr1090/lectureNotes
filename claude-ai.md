@@ -32,3 +32,12 @@
 - /mcp add name - command
 - bloated context window
 - inspect context
+- cloudflare code mode, write tools instead
+- plugins:
+    - subagent
+    - mcp
+    - skills
+
+## automating development
+
+## subagent
