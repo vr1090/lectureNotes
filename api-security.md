@@ -13,3 +13,8 @@
     - shadow: undocumented
     - ghost: API exposed by third party
     - zombie: deperecated, forget to retire
+
+## owasp top 10
+- fastapi and sqlalchemy
+- BOLA: broken object level authorization
+- 
