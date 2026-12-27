@@ -346,3 +346,9 @@ jin, jikan,
     - 人 ... にん di 人気, tapi じん di 新人
     - 食 ... しょく di 外食 dan 飲食店
 - taihen ... melelahkan
+- muzukashi .. susah
+- shitsurei desu ga ... berubah jadi ungkapan...
+- korekara osewanani ... saya akan merepotkan anda
+- kochirakouso ... saya juga
+- okarinasai ... selamat datang
+- PR halaman 106 sampai 107
