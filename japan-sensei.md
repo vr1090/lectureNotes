@@ -330,3 +330,19 @@ jin, jikan,
 - PR kosakata ... 
     - kirim ke irinsan
 
+
+### baca kanji (hiragana)
+- 見学 → けんがく, ken.ga.ku ... kunjungan belajar
+- 外食する → がいしょくする, ga.i.sho.ku su.ru ... makan di luar
+- 高校生 → こうこうせい, ko.u.ko.u.se.i ... murid SMA
+- 少年 → しょうねん, sho.u.ne.n ... anak laki-laki
+- 多少 → たしょう, ta.sho.u ... sedikit banyak, agak
+- 社長 → しゃちょう, sha.cho.u ... direktur, presiden perusahaan
+- 中古車 → ちゅうこしゃ, chu.u.ko.sha ... mobil bekas
+- 人気 → にんき, ni.n.ki ... populer, popularitas
+- 飲食店 → いんしょくてん, i.n.sho.ku.te.n ... restoran, tempat makan
+- 新人 → しんじん, shi.n.ji.n ... orang baru, pegawai baru
+- catatan:
+    - 人 ... にん di 人気, tapi じん di 新人
+    - 食 ... しょく di 外食 dan 飲食店
+- taihen ... melelahkan
