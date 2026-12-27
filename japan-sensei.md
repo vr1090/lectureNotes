@@ -352,3 +352,13 @@ jin, jikan,
 - kochirakouso ... saya juga
 - okarinasai ... selamat datang
 - PR halaman 106 sampai 107
+- ga ... untuk opini dan perasaan
+- ketai ... ponsel .... nokia
+- sumaho ... smartphone
+- ga hoshi ... kunai
+- ingin ... melakukan something ... tai...
+- tabetai ... ingin, wish ... doa
+- verb masu ... diganti jadi tai
+- jepang salon
+    - heya salon ... rambut
+    - byoin ... salon kecantikan
