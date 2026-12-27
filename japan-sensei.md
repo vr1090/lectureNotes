@@ -362,3 +362,8 @@ jin, jikan,
 - jepang salon
     - heya salon ... rambut
     - byoin ... salon kecantikan
+- natsuyasumi .. 
+- takunai ... nomitakunai
+- samui deskara .. samui takui
+- tai ... takata... jadi pass menjadi takata
+- negatif pass menjadi takunakatta
