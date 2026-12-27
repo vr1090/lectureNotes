@@ -367,3 +367,4 @@ jin, jikan,
 - samui deskara .. samui takui
 - tai ... takata... jadi pass menjadi takata
 - negatif pass menjadi takunakatta
+- bab 25 ... N5 setop di bab
